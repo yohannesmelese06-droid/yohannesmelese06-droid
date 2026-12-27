@@ -1,54 +1,73 @@
-<div align="center">
+<img src="assets/hero.svg" width="100%" alt="Hamwraith - Yohannes Melese" />
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,100:003b1f&height=200&section=header&text=HAMWRAITH&fontSize=60&fontColor=00FF41&animation=twinkling&desc=Yohannes%20Melese%20%7C%20Blue%20Team%20in%20training&descSize=18&descAlignY=72" width="100%" alt="Hamwraith - Yohannes Melese" />
+Information Systems student at Haramaya University · Intern experience at Melos Technologies · Running an ICT Academy
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=900&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+booting+defender.exe...;%3E+building+it+so+I+can+protect+it;%3E+watching+the+packets+from+Ethiopia+%F0%9F%87%AA%F0%9F%87%B9" alt="Typing animation" />
+## 🗺️ Roadmap
 
-</div>
+<img src="assets/pipeline.svg" width="100%" alt="Web Dev to Networking to Blue Team to SOC Analyst" />
 
-```yaml
-# identity.yml
-name: Yohannes Melese
-alias: Hamwraith
-base: Addis Ababa area, Ethiopia
-studying: Information Systems @ Haramaya University
-experience: Intern @ Melos Technologies
-also: Running an ICT Academy (CCNA and other certification courses)
-mission: SOC Analyst / Blue Team
-```
+## 📡 Skill radar
 
-## 🚨 Live Alert Queue
+<img src="assets/radar.svg" width="100%" alt="Skills radar" />
 
-| Severity | Alert | Analyst note |
-|:--:|:--|:--|
-| 🔴 HIGH | Curiosity exceeded normal threshold | Not a false positive |
-| 🟠 MED | Repeated connections to Cisco Packet Tracer | Expected: CCNA candidate |
-| 🟡 LOW | React components spawning at odd hours | Front-end developer activity |
-| 🟢 INFO | New skill detected | Added to the baseline |
+## 🚀 Featured project
 
-## 🗺️ Attack Surface? No, Growth Surface
+**[Ghion Hotel website](https://github.com/yohannesmelese06-droid/GHION-v2)**: a redesign for a historic Addis Ababa hotel.
 
-```mermaid
-flowchart LR
-    A[🌐 Web Dev<br/>build it] --> B[🔌 Networking<br/>connect it]
-    B --> C[🛡️ Blue Team<br/>defend it]
-    C --> D((🎯 SOC<br/>Analyst))
-    D -. every alert teaches .-> A
-```
+<!--START_SECTION:streak-->
 
-## 🧰 Loadout
+## 🔐 Cybersecurity Essentials Course Progress (auto-updated)
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C)
-![Cisco](https://img.shields.io/badge/CCNA-0d1117?style=for-the-badge&logo=cisco&logoColor=1BA0D7)
+![Progress](https://img.shields.io/badge/Cybersecurity%20Essentials-1%20%2F%2036-FFD700?style=for-the-badge&logo=hackthebox&logoColor=black)
 
 </div>
+
+_Last checked: 2026-12-27 · An item is checked off automatically the next time you push a commit after finishing it - no manual editing._
+
+| # | Item | Done |
+|:---:|:---|:---:|
+| 1 | 📘 Module 1: Cybersecurity Threats, Vulnerabilities, and Attacks | ✅ |
+| 2 | 📘 Module 2: Securing Networks | ⬜ |
+| 3 | 📘 Module 3: Attacking the Foundation | ⬜ |
+| 4 | 📘 Module 4: Attacking What We Do | ⬜ |
+| 5 | 📘 Module 5: Wireless Network Communication | ⬜ |
+| 6 | 📘 Module 6: Network Security Infrastructure | ⬜ |
+| 7 | 🧩 Checkpoint Exam: Network Security | ⬜ |
+| 8 | 📘 Module 7: The Windows Operating System | ⬜ |
+| 9 | 📘 Module 8: Linux Overview | ⬜ |
+| 10 | 📘 Module 9: System and Endpoint Protection | ⬜ |
+| 11 | 📘 Module 10: Cybersecurity Principles, Practices, and Processes | ⬜ |
+| 12 | 🧩 Checkpoint Exam: OS and Endpoint Security | ⬜ |
+| 13 | 📘 Module 11: Understanding Defense | ⬜ |
+| 14 | 📘 Module 12: System and Network Defense | ⬜ |
+| 15 | 📘 Module 13: Access Control | ⬜ |
+| 16 | 🧩 Checkpoint Exam: Principles, Practices, and Processes of Network Defense | ⬜ |
+| 17 | 📘 Module 14: Access Control Lists | ⬜ |
+| 18 | 📘 Module 15: Firewall Technologies | ⬜ |
+| 19 | 📘 Module 16: Zone-Based Policy Firewalls | ⬜ |
+| 20 | 📘 Module 17: Cloud Security | ⬜ |
+| 21 | 📘 Module 18: Cryptography | ⬜ |
+| 22 | 🧩 Checkpoint Exam: Firewalls, Cryptography, and Cloud Security | ⬜ |
+| 23 | 📘 Module 19: Technologies and Protocols | ⬜ |
+| 24 | 📘 Module 20: Network Security Data | ⬜ |
+| 25 | 📘 Module 21: Evaluating Alerts | ⬜ |
+| 26 | 🧩 Checkpoint Exam: Evaluating Security Alerts | ⬜ |
+| 27 | 📘 Module 22: Governance and Compliance | ⬜ |
+| 28 | 📘 Module 23: Network Security Testing | ⬜ |
+| 29 | 📘 Module 24: Threat Intelligence | ⬜ |
+| 30 | 📘 Module 25: Endpoint Vulnerability Assessment | ⬜ |
+| 31 | 📘 Module 26: Risk Management and Security Controls | ⬜ |
+| 32 | 🧩 Checkpoint Exam: Vulnerability Assessment and Risk Management | ⬜ |
+| 33 | 📘 Module 27: Digital Forensics and Incident Analysis and Response | ⬜ |
+| 34 | 🧩 Checkpoint Exam: Incident Response | ⬜ |
+| 35 | 📝 End of Course Survey | ⬜ |
+| 36 | 🏁 Cybersecurity Essentials Course Final Exam | ⬜ |
+
+> ✅ completed · ⬜ upcoming — 📘 module · 🧩 checkpoint exam · 📝 survey · 🏁 final exam. Items complete in order, one per day.
+
+<!--END_SECTION:streak-->
 
 ## 🕵️ Capture The Flag (try it!)
 
