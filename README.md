@@ -20,7 +20,7 @@ Information Systems student at Haramaya University · Intern experience at Melos
 
 <div align="center">
 
-![Progress](https://img.shields.io/badge/Cybersecurity%20Essentials-1%20%2F%2036-FFD700?style=for-the-badge&logo=hackthebox&logoColor=black)
+![Progress](https://img.shields.io/badge/Cybersecurity%20Essentials-2%20%2F%2036-FFD700?style=for-the-badge&logo=hackthebox&logoColor=black)
 
 </div>
 
@@ -29,7 +29,7 @@ _Last checked: 2026-12-27 · An item is checked off automatically the next time 
 | # | Item | Done |
 |:---:|:---|:---:|
 | 1 | 📘 Module 1: Cybersecurity Threats, Vulnerabilities, and Attacks | ✅ |
-| 2 | 📘 Module 2: Securing Networks | ⬜ |
+| 2 | 📘 Module 2: Securing Networks | ✅ |
 | 3 | 📘 Module 3: Attacking the Foundation | ⬜ |
 | 4 | 📘 Module 4: Attacking What We Do | ⬜ |
 | 5 | 📘 Module 5: Wireless Network Communication | ⬜ |
